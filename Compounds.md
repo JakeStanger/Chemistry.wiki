@@ -34,3 +34,16 @@ If your compound would be written in a factorised form (TNT `C₆H₂(NO₂)₃C
 
 	compound.putElement(Elements.getElement(EnumElement.HYDROGEN));
 	compound.putElement(Elements.getElement(EnumElement.HYDROGEN), 3);
+
+# Using the CompoundNamer
+If you want your compound to show up in-game with a localised name rather than its chemical formula, you must use the `CompoundNamer` class. The required methods are static, so you won't need to make an instance. The namer is very simple to use; you put a chemical formula and the unlocalised name to go with it Below is a description of each of the methods:
+
+    | Method         | Explanation                                       |
+    |----------------|---------------------------------------------------|
+    | getName        | Gets the name for the given formula               |
+    | getNames       | Gets the entire HashMap of names                  |
+    | isFormulaInMap | Checks if the given formula is in the map         |
+    | isNameInMap    | Checks if the given name is in the map            |
+    | putName        | Puts the given formula and name pair into the map |
+
+Once you have put a name in the map, it will be used instead of the chemical formula. Obviously you will also need to put the compound name into language files for it to be translated. Otherwise it will show up in game as `compound.myCompound`.
