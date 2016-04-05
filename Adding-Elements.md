@@ -11,7 +11,7 @@ For isotopes of existing elements, simply extend the existing element (durr). Fo
     | Method                    | Explanation                                                                                                                                                          |
     |---------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
     | giveName                  | The unlocalised name of the element. For example, `hydrogen`.                                                                                                    |
-    | giveSymbol                | The chemical symbol of the element. For example, `H`.                                                                                                            |
+    | giveSymbol                | The chemical symbol of the element. For example, `Li`.                                                                                                            |
     | giveGroup                 | The chemical group of the element. For example, `Group.TRANSITION_METAL`.                                                                                         |
     | giveAtomicNumber          | The atomic number of the element (the number of protons).                                                                                                        |
     | giveAtomicMass            | The atomic mass of the element (the number of protons and neutrons).                                                                                             |
